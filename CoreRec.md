@@ -5,7 +5,7 @@
 4. GraphTransformer
 5. GraphTransformerV2
 6. Bipartite Graph Analysis with Cosine Similarity
-Node Embedding-based Recommendation
+7. Node Embedding-based Recommendation
 
 # CoreRec Supported Algorithms
 
