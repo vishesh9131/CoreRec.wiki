@@ -8,7 +8,7 @@ This document provides a summary of the models used to benchmark the `CoreRec` m
 |                                   | Graph Attention Networks (GATs)    | Use attention mechanisms to weigh the importance of neighboring nodes differently.                |
 |                                   | GraphSAGE                          | Generates node embeddings in an inductive manner, handling new, unseen nodes during training.     |
 ...
-| **Meta Exploit**                  | Meta Exploit                       | The model being benchmarked against the above models.                                             |
+| **graphtransformer**                  | dngscore                       | The model being benchmarked against the above models.                                             |
 
 ## Usage
 
